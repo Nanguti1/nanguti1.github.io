@@ -22,7 +22,7 @@ export const siteConfig = {
   },
   heroStats: [
     // TODO: fill in verified values; null entries are hidden.
-    { value: null as string | null, label: "years building production systems" },
+    { value: "8+", label: "years building production systems" },
     { value: null as string | null, label: "shipped business systems" },
     { value: null as string | null, label: "third-party integrations" },
   ],

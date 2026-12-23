@@ -57,7 +57,7 @@ export default function Home() {
               Wanyonyi.
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-8 text-muted">
-              Full-stack software engineer building production business
+              Full-stack software developer building production business
               systems — storefronts, insurance platforms, marketplaces, and
               operations tooling — from backend services to the interfaces
               people actually use.
