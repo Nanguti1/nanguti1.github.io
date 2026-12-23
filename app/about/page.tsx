@@ -11,7 +11,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Kevin Wanyonyi — full-stack software engineer building web applications and business systems.",
+    "About Kevin Wanyonyi — full-stack software developer building web applications and business systems.",
 };
 
 const capabilityGroups = [
@@ -83,7 +83,7 @@ export default function AboutPage() {
               Kevin Wanyonyi
             </h1>
             <p className="mt-6 max-w-prose text-xl leading-8 text-foreground">
-              Full-stack software engineer focused on practical web
+              Full-stack software developer focused on practical web
               applications and business systems.
             </p>
           </Reveal>
@@ -121,7 +121,7 @@ export default function AboutPage() {
                   Kevin Wanyonyi
                 </p>
                 <p className="mt-1 text-sm text-subtle">
-                  Full-stack software engineer
+                  Full-stack software developer
                 </p>
                 <div className="mt-6 flex flex-col gap-3">
                   <a
@@ -212,7 +212,7 @@ export default function AboutPage() {
               <AboutSection index="01" title="Background">
                 <div className="max-w-prose space-y-6">
                   <p className="text-lg leading-8 text-foreground/80">
-                    Kevin Wanyonyi is a full-stack software engineer who designs
+                    Kevin Wanyonyi is a full-stack software developer who designs
                     and builds web applications and business systems end to
                     end — backend services, APIs, admin tooling, and
                     customer-facing frontends.

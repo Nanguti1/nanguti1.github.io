@@ -5,12 +5,12 @@ import { getProject } from "@/lib/projects";
 const entries = [
   {
     slug: "mwalimuplus",
-    period: "2018 — 2022",
+    period: "Oct 2018 — Apr 2022",
     note: "Core developer within an ~11-person engineering team, including mentoring interns.",
   },
   {
     slug: "afriq-networks",
-    period: "Earlier engagement",
+    period: "May 2022 — May 2023",
     note: "Team contributor within a four-person team including the CTO.",
   },
 ];
